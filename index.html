@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gradus Edu — Kelajagingizni Shakllantiring</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#" class="logo"><div class="logo-icon">🎓</div>Gradus</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#features" data-i18n="nav.features">Xizmatlar</a></li>
+    <li><a href="#certs" data-i18n="nav.certs">Sertifikatlar</a></li>
+    <li><a href="#universities" data-i18n="nav.unis">Universitetlar</a></li>
+    <li><a href="#cv" data-i18n="nav.cv">CV Yaratish</a></li>
+    <li><a href="#local" data-i18n="nav.local">Atrofingizda</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="uz">UZ</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <button class="theme-toggle" id="theme-toggle">🌙</button>
+    <a href="#test" class="nav-cta" id="nav-test-btn" data-i18n="nav.cta">Testni Boshlash →</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#features">Xizmatlar</a>
+  <a href="#certs">Sertifikatlar</a>
+  <a href="#universities">Universitetlar</a>
+  <a href="#cv">CV Yaratish</a>
+  <a href="#local">Atrofingizda</a>
+  <a href="#test" id="mobile-test-link">Testni Boshlash</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-blob blob1"></div>
+  <div class="hero-blob blob2"></div>
+  <div class="hero-blob blob3"></div>
+  <div class="hero-badge"><div class="badge-dot"></div><span data-i18n="hero.badge">O'zbekiston №1 Ta'lim Platformasi</span></div>
+  <h1>Kelajagingizni <span class="grad">Gradus</span> bilan <span data-i18n="hero.title2">shakllantiring</span></h1>
+  <p class="hero-sub" data-i18n="hero.sub">Kitoblar, sertifikatlar, CV, universitetlar, psixologik testlar — hammasi bir joyda.</p>
+  <div class="hero-actions">
+    <button class="btn-primary" id="hero-test-btn">⚡ <span data-i18n="hero.cta1">Bepul Boshlash</span></button>
+    <a href="#features" class="btn-secondary"><span data-i18n="hero.cta2">Qanday ishlaydi?</span> →</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num" data-count="12000">0<span>+</span></div><div class="stat-label" data-i18n="hero.stat1">Foydalanuvchilar</div></div>
+    <div class="stat"><div class="stat-num" data-count="500">0<span>+</span></div><div class="stat-label" data-i18n="hero.stat2">Kitoblar & Podcastlar</div></div>
+    <div class="stat"><div class="stat-num" data-count="150">0<span>+</span></div><div class="stat-label" data-i18n="hero.stat3">Universitetlar</div></div>
+    <div class="stat"><div class="stat-num" data-count="98">0<span>%</span></div><div class="stat-label" data-i18n="hero.stat4">Mamnun foydalanuvchilar</div></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="features-head reveal" style="margin-bottom:60px">
+      <div class="section-label" data-i18n="features.label">Xizmatlar</div>
+      <h2 class="section-title" data-i18n="features.title">Hamma narsani bir platformadan</h2>
+      <p class="section-sub" data-i18n="features.sub">Kasbingizdan tortib chet eldagi imkoniyatlargacha — Gradus Edu yoningizda.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1"><div class="feature-icon ic-green">📚</div><h3 data-i18n="f1.title">Kitoblar & Podcastlar</h3><p data-i18n="f1.desc">Kasbingizga oid kitoblar va eng dolzarb podcastlar. O'zbek, rus va ingliz tillarida.</p><span class="feature-tag">O'zbek tili</span></div>
+      <div class="feature-card reveal reveal-delay-2"><div class="feature-icon ic-blue">📄</div><h3 data-i18n="f2.title">CV Yaratish (AI bilan)</h3><p data-i18n="f2.desc">Professional CV tayyorlang. Xalqaro standartlarga mos ATS-friendly formatda.</p><span class="feature-tag blue">AI Powered</span></div>
+      <div class="feature-card reveal reveal-delay-3"><div class="feature-icon ic-gold">🏆</div><h3 data-i18n="f3.title">Xalqaro Sertifikatlar</h3><p data-i18n="f3.desc">IELTS, TOEFL, CFA, PMP va boshqa 200+ sertifikatlar uchun roadmap.</p><span class="feature-tag">Roadmap</span></div>
+      <div class="feature-card reveal reveal-delay-1"><div class="feature-icon ic-red">✈️</div><h3 data-i18n="f4.title">Chet Elda Ishlash & O'qish</h3><p data-i18n="f4.desc">Zarur hujjatlar, vizalar, til talablari. 50+ davlat bo'yicha tayyorgarlik rejasi.</p><span class="feature-tag red">Visa Guide</span></div>
+      <div class="feature-card reveal reveal-delay-2"><div class="feature-icon ic-purple">🧠</div><h3 data-i18n="f5.title">Psixologik Testlar</h3><p data-i18n="f5.desc">MBTI, Holland va boshqa testlar orqali qaysi kasb egasi bo'lishingizni aniqlang.</p><span class="feature-tag purple">Kasbni Aniqlash</span></div>
+      <div class="feature-card reveal reveal-delay-3"><div class="feature-icon ic-teal">🎓</div><h3 data-i18n="f6.title">Universitetlarga Kirish</h3><p data-i18n="f6.desc">TOP-100 universitetlarga qanday kirish, kirish ballari va stipendiyalar.</p><span class="feature-tag blue">TOP 100</span></div>
+      <div class="feature-card reveal reveal-delay-1"><div class="feature-icon ic-green">📍</div><h3 data-i18n="f7.title">Atrofingizdagi O'quv Markazlar</h3><p data-i18n="f7.desc">Kurslar, kutubxonalar, kitob do'konlari haqida ma'lumot va reyting.</p><span class="feature-tag">Joylashuv</span></div>
+      <div class="feature-card reveal reveal-delay-2"><div class="feature-icon ic-blue">📖</div><h3 data-i18n="f8.title">Kitob Bron Qilish</h3><p data-i18n="f8.desc">Yaqin kutubxona yoki kitob do'konidan kitobni onlayn bron qiling.</p><span class="feature-tag blue">Online Bron</span></div>
+      <div class="feature-card reveal reveal-delay-3"><div class="feature-icon ic-gold">🏛️</div><h3 data-i18n="f9.title">Diplomlar Haqida</h3><p data-i18n="f9.desc">O'zbekiston va xorij diplomlarini solishtirish, nostrifikatsiya va tan olinishi.</p><span class="feature-tag">UZ & Xorij</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="hiw" id="how">
+  <div class="container">
+    <div class="section-label">Qanday ishlaydi</div>
+    <h2 class="section-title">4 ta oddiy qadam</h2>
+    <div class="hiw-grid">
+      <div class="steps">
+        <div class="step reveal"><div class="step-num">01</div><div class="step-body"><h4>Testni toping</h4><p>Psixologik test orqali qiziqishlaringizni va mos kasblarni aniqlang.</p></div></div>
+        <div class="step reveal reveal-delay-1"><div class="step-num">02</div><div class="step-body"><h4>Yo'nalishni tanlang</h4><p>AI tavsiyalari asosida maqsad universitetlaringizni belgilang.</p></div></div>
+        <div class="step reveal reveal-delay-2"><div class="step-num">03</div><div class="step-body"><h4>Roadmap oling</h4><p>Sertifikatlar, til sinovlari va universitetga kirish rejasi hosil qiling.</p></div></div>
+        <div class="step reveal reveal-delay-3"><div class="step-num">04</div><div class="step-body"><h4>Maqsadga erishing</h4><p>CV tayyorlang, ariza yuboring — Gradus Edu yoningizda bo'ladi.</p></div></div>
+      </div>
+      <div class="hiw-visual reveal">
+        <p class="dashboard-label">Shaxsiy Dashboard</p>
+        <div class="phone-mock">
+          <div class="mock-bar"><div class="mock-dot red"></div><div class="mock-dot yellow"></div><div class="mock-dot green"></div></div>
+          <div class="mock-item accent"></div><div class="mock-item w80"></div><div class="mock-item w60"></div><div class="mock-item w40"></div>
+          <div class="mock-btn">✓ Roadmap tayyor</div>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat green"><div class="dash-num">84%</div><div class="dash-lbl">Progress</div></div>
+          <div class="dash-stat blue"><div class="dash-num">12</div><div class="dash-lbl">Topshiriqlar</div></div>
+          <div class="dash-stat red"><div class="dash-num">3</div><div class="dash-lbl">Sertifikat</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="roadmap" id="roadmap">
+  <div class="container">
+    <div class="section-label">TOP-100 ga yo'l</div>
+    <h2 class="section-title">Dunyo universitetlariga qanday kirish mumkin</h2>
+    <p class="section-sub">MIT, Oxford, NUS — har biriga aniq roadmap va bosqichlar.</p>
+    <div class="roadmap-grid">
+      <div class="rm-step reveal"><div class="rm-circle">🧠</div><h4>Psixologik Test</h4><p>O'zingizni taning</p></div>
+      <div class="rm-step reveal reveal-delay-1"><div class="rm-circle">📋</div><h4>Sertifikatlar</h4><p>IELTS, SAT, GMAT</p></div>
+      <div class="rm-step reveal reveal-delay-2"><div class="rm-circle">📄</div><h4>Hujjatlar</h4><p>CV, motivatsion xat</p></div>
+      <div class="rm-step reveal reveal-delay-3"><div class="rm-circle">🎓</div><h4>Qabul!</h4><p>Ariza va viza</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section class="certs" id="certs">
+  <div class="container">
+    <div class="section-label">Sertifikatlar</div>
+    <h2 class="section-title">Xalqaro tan olingan sertifikatlar</h2>
+    <p class="section-sub">Har bir sertifikat uchun tayyorgarlik rejasi, resurslar va eng yaxshi kurslar.</p>
+    <div class="certs-grid">
+      <div class="cert-card reveal"><div class="cert-level">Til Sinovlari</div><h3>IELTS / TOEFL</h3><p>Chet elda o'qish va ishlash uchun eng zarur til sinovlari. 6-12 oylik tayyorgarlik rejasi.</p><div class="cert-meta"><span class="cert-badge">Ingliz tili</span><span class="cert-badge">6-12 oy</span></div></div>
+      <div class="cert-card reveal reveal-delay-1"><div class="cert-level">IT & Dasturlash</div><h3>AWS / Google Cloud</h3><p>Bulutli texnologiyalar sertifikatlari. IT sohasida karyerangizni tezlashtirib yuboring.</p><div class="cert-meta"><span class="cert-badge">IT</span><span class="cert-badge">3-6 oy</span></div></div>
+      <div class="cert-card reveal reveal-delay-2"><div class="cert-level">Biznes & Moliya</div><h3>CFA / ACCA / PMP</h3><p>Moliya va loyiha boshqaruvi sohasida xalqaro e'tirof etilgan professional sertifikatlar.</p><div class="cert-meta"><span class="cert-badge">Biznes</span><span class="cert-badge">12-24 oy</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- UNIVERSITIES -->
+<section class="unis" id="universities">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Universitetlar</div>
+      <h2 class="section-title">O'zbekiston & Dunyo universitetlari</h2>
+      <p class="section-sub">Kirish ballari, fakultetlar, stipendiyalar va har bir universitetga to'liq ma'lumot.</p>
+    </div>
+    <div class="unis-search-row">
+      <input class="unis-search" id="uni-search" type="text" placeholder="🔍  Universitet qidiring..."/>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">Barchasi</button>
+        <button class="filter-tab" data-filter="world">🌍 Xalqaro</button>
+        <button class="filter-tab" data-filter="uz">🇺🇿 O'zbekiston</button>
+        <button class="filter-tab" data-filter="top10">TOP 10</button>
+      </div>
+    </div>
+    <div class="unis-grid" id="unis-grid"></div>
+    <div class="unis-empty" id="unis-empty">🔍 Hech narsa topilmadi</div>
+  </div>
+</section>
+
+<!-- PSYCH TEST -->
+<section class="test-section" id="test">
+  <div class="container">
+    <div class="section-label">Psixologik Test</div>
+    <h2 class="section-title">O'zingizni toping</h2>
+    <div class="test-box reveal">
+      <h2>Qaysi kasb siz uchun mos?</h2>
+      <p>15 daqiqalik test orqali kuchli tomonlaringiz va mos yo'nalishlarni aniqlang.</p>
+      <div class="test-cards">
+        <div class="test-trait"><div class="tt-dot tt-green"></div>MBTI Shaxsiyat</div>
+        <div class="test-trait"><div class="tt-dot tt-blue"></div>Holland Kodu</div>
+        <div class="test-trait"><div class="tt-dot tt-red"></div>Kuchli Tomonlar</div>
+        <div class="test-trait"><div class="tt-dot tt-green"></div>Intellekt Turi</div>
+        <div class="test-trait"><div class="tt-dot tt-blue"></div>Qiziqishlar Xaritasi</div>
+      </div>
+      <button class="btn-primary" id="open-test-btn" style="margin:0 auto">🧠 Testni Boshlash — Bepul</button>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="local" id="local">
+  <div class="container">
+    <div class="section-label">Yaqin atrofingizda</div>
+    <h2 class="section-title">Toshkentdagi imkoniyatlar</h2>
+    <p class="section-sub">Tumaningizga qarab kurslar, kutubxonalar va kitob do'konlarini toping.</p>
+    <div class="local-grid">
+      <div class="local-map reveal">
+        <div class="map-pin" style="top:45%;left:48%"></div>
+        <div class="map-pin" style="top:40%;left:45%;--pin-color:#4d8fff;--pin-shadow:rgba(77,143,255,0.15);animation-delay:.5s"></div>
+        <div class="map-pin" style="top:60%;left:60%;--pin-color:#ff6b6b;--pin-shadow:rgba(255,107,107,0.15);animation-delay:1s"></div>
+        <div class="map-pin" style="top:30%;left:30%;animation-delay:1.5s"></div>
+        <div class="map-label">TOSHKENT</div>
+      </div>
+      <div class="local-list">
+        <div class="local-item reveal"><div class="local-icon">📚</div><div><h4>Alisher Navoiy Kutubxonasi</h4><p>Davlat, bepul kirish • Yunusobod</p></div><div class="local-dist">1.2 km</div></div>
+        <div class="local-item reveal reveal-delay-1"><div class="local-icon">🏫</div><div><h4>Najot Ta'lim</h4><p>IELTS, IT, Dasturlash kurslari</p></div><div class="local-dist">2.4 km</div></div>
+        <div class="local-item reveal reveal-delay-2 bron-trigger" data-book="Ziyonet Kitob Do'koni"><div class="local-icon">📖</div><div><h4>Ziyonet Kitob Do'koni</h4><p>O'quv va badiiy adabiyot • <span class="accent-text">Online bron ✓</span></p></div><div class="local-dist">0.8 km</div></div>
+        <div class="local-item reveal reveal-delay-3 bron-trigger" data-book="IT Academy Kutubxonasi"><div class="local-icon">💻</div><div><h4>IT Academy</h4><p>Frontend, Backend, Data Science • <span class="accent-text">Online bron ✓</span></p></div><div class="local-dist">3.1 km</div></div>
+        <button class="btn-secondary" id="open-bron-btn" style="margin-top:4px">📖 Kitob Bron Qilish</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CV BUILDER -->
+<section class="cv-section" id="cv">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">CV Yaratish</div>
+      <h2 class="section-title">Real-time professional CV</h2>
+      <p class="section-sub">Ma'lumotlaringizni kiriting — CV darhol yangilanib boradi.</p>
+    </div>
+    <div class="cv-builder">
+      <!-- FORM PANEL -->
+      <div class="cv-form-panel">
+        <div class="cv-section-group">
+          <h4 class="cv-group-head" data-head="personal">👤 Shaxsiy Ma'lumotlar</h4>
+          <div class="form-row"><div class="form-group"><label class="form-label">Ism Familiya</label><input class="form-input" id="cv-name" placeholder="Abdullayev Jasur"/></div><div class="form-group"><label class="form-label">Kasb / Lavozim</label><input class="form-input" id="cv-role" placeholder="Frontend Developer"/></div></div>
+          <div class="form-row mt12"><div class="form-group"><label class="form-label">Email</label><input class="form-input" id="cv-email" placeholder="email@gmail.com"/></div><div class="form-group"><label class="form-label">Telefon</label><input class="form-input" id="cv-phone" placeholder="+998 90 123 45 67"/></div></div>
+          <div class="form-group mt12"><label class="form-label">Shahar</label><input class="form-input" id="cv-city" placeholder="Toshkent, O'zbekiston"/></div>
+        </div>
+        <div class="cv-section-group">
+          <h4 class="cv-group-head" data-head="exp">💼 Ish Tajribasi</h4>
+          <div id="exp-list"></div>
+          <button class="cv-add-btn" id="add-exp-btn">+ Tajriba qo'shish</button>
+        </div>
+        <div class="cv-section-group">
+          <h4 class="cv-group-head" data-head="edu">🎓 Ta'lim</h4>
+          <div id="edu-list"></div>
+          <button class="cv-add-btn" id="add-edu-btn">+ Ta'lim qo'shish</button>
+        </div>
+        <div class="cv-section-group">
+          <h4 class="cv-group-head" data-head="skills">⚡ Ko'nikmalar</h4>
+          <div class="form-group"><label class="form-label">Ko'nikmalar (vergul bilan ajrating)</label><input class="form-input" id="cv-skills" placeholder="React, Python, IELTS 7.0, Figma"/></div>
+          <div id="ai-suggest-area"></div>
+        </div>
+        <div class="cv-section-group">
+          <h4 class="cv-group-head" data-head="lang">🌐 CV Tili</h4>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">Tanlang</label><select class="form-input" id="cv-lang"><option value="uz">O'zbek</option><option value="ru">Русский</option><option value="en">English</option></select></div>
+            <div class="form-group flex-end"><button class="btn-primary full-width" id="cv-download-btn">⬇ Yuklab olish</button></div>
+          </div>
+        </div>
+      </div>
+      <!-- PREVIEW PANEL -->
+      <div class="cv-preview-panel" id="cv-preview">
+        <div class="cvp-header">
+          <div><div class="cvp-name" id="prev-name">Ismi Familiyasi</div><div class="cvp-role" id="prev-role">Kasb / Lavozim</div></div>
+          <div class="cvp-contact" id="prev-contact">email@gmail.com<br/>+998 90 000 00 00<br/>Toshkent</div>
+        </div>
+        <div class="cvp-line"></div>
+        <div class="cvp-section"><div class="cvp-sec-title" id="prev-exp-label">Ish Tajribasi</div><div id="prev-exp"><div class="cvp-item muted">Ma'lumot kiriting...</div></div></div>
+        <div class="cvp-line"></div>
+        <div class="cvp-section"><div class="cvp-sec-title" id="prev-edu-label">Ta'lim</div><div id="prev-edu"><div class="cvp-item muted">Ma'lumot kiriting...</div></div></div>
+        <div class="cvp-line"></div>
+        <div class="cvp-section"><div class="cvp-sec-title" id="prev-skills-label">Ko'nikmalar</div><div class="cvp-skills" id="prev-skills"><span class="cvp-skill">React</span><span class="cvp-skill">Python</span></div></div>
+        <button class="cv-dl-btn" id="cv-dl-btn2">⬇ PDF yuklab olish</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="reveal">Kelajagingiz bugundan <span class="accent-text">boshlanadi</span></h2>
+    <p class="reveal">Bepul ro'yxatdan o'ting va birinchi qadamingizni tashlang. 12,000+ yoshlar allaqachon boshladi.</p>
+    <div class="reveal cta-btns">
+      <button class="btn-primary" id="cta-test-btn">⚡ Bepul Ro'yxatdan O'tish</button>
+      <a href="#features" class="btn-secondary">Batafsil o'rganish →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><div class="logo footer-logo-wrap"><div class="logo-icon">🎓</div><span class="footer-brand">Gradus</span></div><p class="footer-desc">O'zbekiston yoshlari uchun karyera, ta'lim va rivojlanish platformasi.</p></div>
+      <div class="footer-col"><h5>Xizmatlar</h5><ul><li><a href="#">Kitoblar</a></li><li><a href="#">CV Yaratish</a></li><li><a href="#">Psixologik Test</a></li><li><a href="#">Roadmap</a></li></ul></div>
+      <div class="footer-col"><h5>Ta'lim</h5><ul><li><a href="#">Universitetlar</a></li><li><a href="#">Sertifikatlar</a></li><li><a href="#">O'quv Markazlar</a></li><li><a href="#">Kitob Bron</a></li></ul></div>
+      <div class="footer-col"><h5>Kompaniya</h5><ul><li><a href="#">Biz haqimizda</a></li><li><a href="#">Hamkorlik</a></li><li><a href="#">Blog</a></li><li><a href="#">Aloqa</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-logo-text">Gradus</div>
+      <div>© 202 Gradus Edu. Barcha huquqlar himoyalangan.</div>
+      <div class="footer-socials"><a href="#">Telegram</a><a href="#">Instagram</a><a href="#">YouTube</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- PSYCH TEST MODAL -->
+<div class="modal-overlay" id="test-modal">
+  <div class="modal">
+    <button class="modal-close" id="close-test">✕</button>
+    <div id="test-body"></div>
+  </div>
+</div>
+
+<!-- BRON MODAL -->
+<div class="modal-overlay" id="bron-modal">
+  <div class="modal bron-modal">
+    <button class="modal-close" id="close-bron">✕</button>
+    <div id="bron-form-body">
+      <h3 class="modal-title">📖 Kitob Bron Qilish</h3>
+      <p class="subtitle" id="bron-place-name">Joy tanlang</p>
+      <div class="form-group"><label class="form-label">Kitob nomi</label><input class="form-input" id="bron-book" placeholder="Masalan: Atomic Habits"/></div>
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">Ism Familiya</label><input class="form-input" id="bron-name" placeholder="To'liq ismingiz"/></div>
+        <div class="form-group"><label class="form-label">Telefon</label><input class="form-input" id="bron-phone" placeholder="+998 90 ..."/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">Sana</label><input class="form-input" id="bron-date" type="date"/></div>
+        <div class="form-group"><label class="form-label">Joy</label>
+          <select class="form-input" id="bron-place">
+            <option>Ziyonet Kitob Do'koni (0.8 km)</option>
+            <option>IT Academy Kutubxonasi (3.1 km)</option>
+            <option>Alisher Navoiy Kutubxonasi (1.2 km)</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-primary full-width mt8" id="bron-submit-btn">✅ Bron Tasdiqlash</button>
+    </div>
+    <div class="bron-success" id="bron-success">
+      <div class="success-icon">🎉</div>
+      <h3>Bron Tasdiqlandi!</h3>
+      <p id="bron-confirm-msg">Kitobingiz tayyor bo'lgach, SMS orqali xabar beramiz.</p>
+      <button class="btn-secondary mt16" id="bron-close-btn">Yopish</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><span id="toast-msg"></span></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/counter.js"></script>
+<script src="js/reveal.js"></script>
+<script src="js/universities.js"></script>
+<script src="js/test.js"></script>
+<script src="js/bron.js"></script>
+<script src="js/cv.js"></script>
+<script src="js/toast.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
